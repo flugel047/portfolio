@@ -1,0 +1,8 @@
+*{
+  background-color: rgb(200, 197, 197);
+}
+.navbar{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+}
